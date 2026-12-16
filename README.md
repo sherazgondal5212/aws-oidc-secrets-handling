@@ -111,8 +111,4 @@ Delete branch `test-wrong-branch` from GitHub:
 
 ## Status
 
-*Project 5.3 - Completed ✅*
-
-Ye paste kar ke **Commit** kar do.
-
-Batao, HTML case study bhi bana dun 5.2 jaisa?
+*Project 5.3 - Completed 
